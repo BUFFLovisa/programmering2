@@ -16,3 +16,4 @@ class bankkonto:
 k = bankkonto()
 k.kontohavare = person()
 k.kontohavare.förnamn = 'Brus'
+

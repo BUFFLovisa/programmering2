@@ -7,8 +7,8 @@ class Bil:
         self.motoreffekt = motoreffekt
         self.ägare = ägare
 
-bil1 = Bil(sol 123, Chrysler, 1964, 300 Hk)
-bil2 = Bil(din mamma 123, Cadillac, 1960, 2560kg, 349 Hk)
+bil1 = Bil('sol 123', 'Chrysler', 1964, 300)
+bil2 = Bil('din mamma 123', 'Cadillac', 1960, 2560 , 349)
 
 
 print(bil2.fabrikat)
